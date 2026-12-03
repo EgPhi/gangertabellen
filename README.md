@@ -43,11 +43,22 @@ Bilderna ovan är riktiga delningsbilder, renderade av appen själv (se *Uppdate
 ### Om macOS säger att appen inte kan öppnas
 
 Releaser som byggs utan Apple Developer ID är bara ad hoc-signerade. Gatekeeper stoppar dem
-första gången med ett meddelande om att Apple inte kan kontrollera appen. Så här öppnar du den:
+första gången med meddelandet *"Apple kunde inte verifiera att 'Gangertabell.app' är fri från
+sabotageprogram …"*. Så här öppnar du den:
 
-- **Högerklicka** (eller ctrl-klicka) på appen i Program, välj **Öppna** och sedan **Öppna** igen i dialogen.
-- Eller: försök öppna appen en gång, gå till **Systeminställningar > Integritet och säkerhet**,
-  scrolla ner och klicka **Öppna ändå** vid Gångertabellen. Bekräfta med lösenord eller Touch ID.
+1. Klicka **Klar** i dialogen (inte "Flytta till papperskorgen").
+2. Öppna **Systeminställningar > Integritet och säkerhet** och scrolla ner till **Säkerhet**.
+3. Klicka **Öppna ändå** vid Gangertabell.app och bekräfta med lösenord eller Touch ID.
+4. Klicka **Öppna** i nästa dialog.
+
+På macOS 14 Sonoma räcker det också att högerklicka på appen och välja **Öppna**. Från macOS 15
+fungerar bara vägen via Systeminställningar.
+
+Vill du hellre använda Terminal kan du ta bort karantänmärkningen (gör det bara med filer du litar på):
+
+```bash
+xattr -dr com.apple.quarantine /Applications/Gangertabell.app
+```
 
 Det behövs bara första gången. Releaser som har signerats och notariserats (se *Släppa en ny
 version*) öppnas direkt.
