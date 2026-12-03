@@ -33,7 +33,10 @@ Bilderna ovan är riktiga delningsbilder, renderade av appen själv (se *Uppdate
 
 ## Installera
 
-1. Hämta senaste `Gangertabellen-x.y.z.dmg` (eller `.zip`) under **Releases** på GitHub.
+1. Gå till **[senaste versionen](https://github.com/EgPhi/gangertabellen/releases/latest)** och klicka på
+   `Gangertabellen-1.0.0.dmg` under **Assets** längst ner för att ladda ner.
+   (Direktlänk: [Gangertabellen-1.0.0.dmg](https://github.com/EgPhi/gangertabellen/releases/download/v1.0.0/Gangertabellen-1.0.0.dmg).
+   På repots startsida hittar du samma sak under **Releases** i högerspalten.)
 2. Öppna dmg-filen och dra **Gangertabell** till **Program**.
 3. Starta appen.
 
